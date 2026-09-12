@@ -138,6 +138,11 @@ EditorQuickOpenDialog::EditorQuickOpenDialog() {
 	get_ok_button()->hide();
 }
 
+void EditorQuickOpenDialog::add_custom_control(Control *p_control) {
+	ERR_FAIL_NULL(p_control);
+	container->get_parent()->add_child(p_control);
+}
+
 String EditorQuickOpenDialog::get_dialog_title(const Vector<StringName> &p_base_types) {
 	if (p_base_types.size() > 1) {
 		return TTR("Select Resource");

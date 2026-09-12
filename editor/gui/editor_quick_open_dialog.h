@@ -262,6 +262,7 @@ public:
 	void popup_dialog(const Vector<StringName> &p_base_types, const Callable &p_item_selected_callback, bool p_allow_type_switching = false);
 	void popup_dialog_for_instantiating_scenes(const Callable &p_item_selected_callback);
 	void popup_dialog_for_property(const Vector<StringName> &p_base_types, Object *p_obj, const StringName &p_path, const Callable &p_item_selected_callback);
+	void add_custom_control(Control *p_control);
 	EditorQuickOpenDialog();
 
 protected:
