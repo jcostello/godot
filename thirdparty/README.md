@@ -1385,6 +1385,7 @@ Files extracted from upstream source:
 Patches:
 
 - `0001-missing-stdlib-include.patch` ([GH-126238](https://github.com/godotengine/godot/pull/126238))
+- `0001-min-chart-size.patch` (adds `PackOptions::minChartSize`, which stretches thin charts along their thin axis)
 
 
 ## zlib
